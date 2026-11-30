@@ -191,6 +191,7 @@
   },
   "active": "17be0b8d8f1f726e",
   "lastOpenFiles": [
+    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/other.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/签名和防降级.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/试运行确认和回滚.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/升级状态区，写到一半掉电能接着判断.md",
@@ -235,7 +236,6 @@
     "learning/src/objInfo/assets/Pasted image 20261012154741.png",
     "learning/src/objInfo/assets/Pasted image 20261012153300.png",
     "Embedded/Embedded/README.md",
-    "learning/webServer/readme.md",
     "learning/src/objInfo/assets/Pasted image 20261006160827.png"
   ]
 }
