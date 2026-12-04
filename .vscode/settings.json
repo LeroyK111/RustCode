@@ -39,7 +39,8 @@
   // 需要代码提示和补全的项目路径 自行添加 vscode插件还是太慢了
   "rust-analyzer.linkedProjects": [
     "./learning/Cargo.toml",
-    "./Embedded/NUCLEOF446RE/nucleo-f446re/Cargo.toml"
+    "./Embedded/NUCLEOF446RE/nucleo-f446re/Cargo.toml",
+    "./letterTools/量子加密/pq-prod/Cargo.toml",
   ],
   "rust-analyzer.showUnlinkedFileNotification": true,
 }
