@@ -40,7 +40,10 @@
   "rust-analyzer.linkedProjects": [
     "./learning/Cargo.toml",
     "./Embedded/NUCLEOF446RE/nucleo-f446re/Cargo.toml",
+<<<<<<< HEAD
     "./letterTools/量子加密/pq-prod/Cargo.toml",
+=======
+>>>>>>> 6d33b85 (更新 workspace.json，替换旧的最近打开文件路径并添加新的文件路径以支持嵌入式开发)
   ],
   "rust-analyzer.showUnlinkedFileNotification": true,
 }
