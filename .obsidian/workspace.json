@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Embedded/NUCLEOF446RE/readme.md",
+                "file": "Embedded/RTOS/readme.md",
                 "mode": "source",
                 "source": false
               },
@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "91de19fb6c56e676",
@@ -162,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Embedded/NUCLEOF446RE/readme.md",
+                "file": "Embedded/RTOS/readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,6 +192,7 @@
   },
   "active": "17be0b8d8f1f726e",
   "lastOpenFiles": [
+    "Embedded/NUCLEOF446RE/readme.md",
     "webServer/target/flycheck25/stdout",
     "webServer/target/flycheck25/stderr",
     "webServer/target/flycheck25",
@@ -201,7 +203,6 @@
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/lib-leptos.json",
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/invoked.timestamp",
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/dep-lib-leptos",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/out",
     "Embedded/NUCLEOF446RE/paper_figures/fig4_cargo_build.png",
     "Embedded/NUCLEOF446RE/paper_figures/orig_image1.png",
     "Embedded/NUCLEOF446RE/paper_figures/fig3_probe_rs_flash.png",
@@ -225,7 +226,6 @@
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader2.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader copy.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader.md",
-    "Embedded/NUCLEOF446RE/readme.md",
     "Embedded/ESP32/readme.md",
     "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch19/readme.md",
     "Embedded/readme.md",
