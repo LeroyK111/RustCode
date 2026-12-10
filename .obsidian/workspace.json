@@ -192,6 +192,7 @@
   },
   "active": "17be0b8d8f1f726e",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Embedded/NUCLEOF446RE/readme.md",
     "webServer/target/flycheck25/stdout",
     "webServer/target/flycheck25/stderr",
@@ -203,6 +204,19 @@
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/lib-leptos.json",
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/invoked.timestamp",
     "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/dep-lib-leptos",
+=======
+    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hoyaay6f9g-0ee8tdg-working/dep-graph.part.bin",
+    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hoyaay6f9g-0ee8tdg-working",
+    "pinProject/target/debug/incremental/pinProject-0mole8vxnopfz/s-hoyaayfkhj-0x9xh4j-working/dep-graph.part.bin",
+    "pinProject/target/debug/incremental/pinProject-0mole8vxnopfz/s-hoyaayfkhj-0x9xh4j-working",
+    "pinProject/target/debug/incremental/pinProject-2i43zkv7ijxch/s-hoyaaygixz-1mb8yt9-working/dep-graph.part.bin",
+    "pinProject/target/debug/incremental/pinProject-2i43zkv7ijxch/s-hoyaaygixz-1mb8yt9-working",
+    "tokioLearning/target/debug/incremental/tokioLearning-25gh99pat0tzt/s-hoyaayhapd-1ahi7ye-working/dep-graph.part.bin",
+    "tokioLearning/target/debug/incremental/tokioLearning-25gh99pat0tzt/s-hoyaayhapd-1ahi7ye-working",
+    "tokioLearning/target/debug/incremental/tokioLearning-1rr5bnybuwo0i/s-hoyaaygkg2-1ls826c-working/dep-graph.part.bin",
+    "tokioLearning/target/debug/incremental/tokioLearning-1rr5bnybuwo0i/s-hoyaaygkg2-1ls826c-working",
+    "thread_adv/target/debug/incremental/thread_adv-01nma7309ecxg/s-hoyaayf37x-0llznk3-working/dep-graph.part.bin",
+>>>>>>> 52a6ef3 (更新 workspace.json，替换最近打开文件路径以支持新的项目)
     "Embedded/NUCLEOF446RE/paper_figures/fig4_cargo_build.png",
     "Embedded/NUCLEOF446RE/paper_figures/orig_image1.png",
     "Embedded/NUCLEOF446RE/paper_figures/fig3_probe_rs_flash.png",
