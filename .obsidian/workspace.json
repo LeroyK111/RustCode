@@ -1,42 +1,37 @@
 {
   "main": {
-    "id": "efbbbf6b9a649864",
+    "id": "08a82c97faea8a46",
     "type": "split",
     "children": [
       {
-        "id": "a748844261dd6e4f",
+        "id": "bb94d85b60f621f1",
         "type": "tabs",
         "children": [
           {
-            "id": "17be0b8d8f1f726e",
+            "id": "4004157eee30d11f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Embedded/RTOS/readme.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "readme"
+              "title": "新标签页"
             }
           }
-        ],
-        "stacked": true
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "073af6ef77500bb4",
+    "id": "6c07f1635bd66dcc",
     "type": "split",
     "children": [
       {
-        "id": "63896f6968c22cc2",
+        "id": "d57521927d5ab9ef",
         "type": "tabs",
         "children": [
           {
-            "id": "d0c9da461e5da90a",
+            "id": "0518cf734a8141a2",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -51,7 +46,7 @@
             }
           },
           {
-            "id": "5a4d1bac61bb4585",
+            "id": "bf36cbc3b090762f",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -68,7 +63,7 @@
             }
           },
           {
-            "id": "dec3d6057213ebb6",
+            "id": "2f8f6f99542e6e79",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -84,25 +79,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
-    "id": "91de19fb6c56e676",
+    "id": "e76a1f17c9ba151f",
     "type": "split",
     "children": [
       {
-        "id": "6fd4acc020e0e5e7",
+        "id": "f6ffb365bc71e345",
         "type": "tabs",
         "children": [
           {
-            "id": "5fde4f6d7a65d087",
+            "id": "4a033068370d4473",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
-                "collapseAll": true,
+                "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -115,12 +108,11 @@
             }
           },
           {
-            "id": "e8112a43e58cb21a",
+            "id": "1429e1053ad5acdb",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -129,7 +121,7 @@
             }
           },
           {
-            "id": "3b31526cfa2db8a2",
+            "id": "63e37df6b9d56fc1",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -144,7 +136,7 @@
             }
           },
           {
-            "id": "056c4d9c96e87f29",
+            "id": "f5efeb0aeba17502",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -158,12 +150,11 @@
             }
           },
           {
-            "id": "6f1ff60748375a81",
+            "id": "699917601d61c0c2",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Embedded/RTOS/readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -172,12 +163,12 @@
               "title": "大纲"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -190,66 +181,18 @@
       "bases:新建数据库": false
     }
   },
-  "active": "17be0b8d8f1f726e",
+  "active": "4004157eee30d11f",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "Embedded/NUCLEOF446RE/readme.md",
-    "webServer/target/flycheck25/stdout",
-    "webServer/target/flycheck25/stderr",
-    "webServer/target/flycheck25",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/out/libleptos-3c6545bf150614e9.rmeta",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/output-lib-leptos",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/out/leptos-3c6545bf150614e9.d",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/lib-leptos",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/lib-leptos.json",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/invoked.timestamp",
-    "webServer/target/debug/build/leptos/3c6545bf150614e9/fingerprint/dep-lib-leptos",
-=======
-    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hoyaay6f9g-0ee8tdg-working/dep-graph.part.bin",
-    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hoyaay6f9g-0ee8tdg-working",
-    "pinProject/target/debug/incremental/pinProject-0mole8vxnopfz/s-hoyaayfkhj-0x9xh4j-working/dep-graph.part.bin",
-    "pinProject/target/debug/incremental/pinProject-0mole8vxnopfz/s-hoyaayfkhj-0x9xh4j-working",
-    "pinProject/target/debug/incremental/pinProject-2i43zkv7ijxch/s-hoyaaygixz-1mb8yt9-working/dep-graph.part.bin",
-    "pinProject/target/debug/incremental/pinProject-2i43zkv7ijxch/s-hoyaaygixz-1mb8yt9-working",
-    "tokioLearning/target/debug/incremental/tokioLearning-25gh99pat0tzt/s-hoyaayhapd-1ahi7ye-working/dep-graph.part.bin",
-    "tokioLearning/target/debug/incremental/tokioLearning-25gh99pat0tzt/s-hoyaayhapd-1ahi7ye-working",
-    "tokioLearning/target/debug/incremental/tokioLearning-1rr5bnybuwo0i/s-hoyaaygkg2-1ls826c-working/dep-graph.part.bin",
-    "tokioLearning/target/debug/incremental/tokioLearning-1rr5bnybuwo0i/s-hoyaaygkg2-1ls826c-working",
-    "thread_adv/target/debug/incremental/thread_adv-01nma7309ecxg/s-hoyaayf37x-0llznk3-working/dep-graph.part.bin",
->>>>>>> 52a6ef3 (更新 workspace.json，替换最近打开文件路径以支持新的项目)
-    "Embedded/NUCLEOF446RE/paper_figures/fig4_cargo_build.png",
-    "Embedded/NUCLEOF446RE/paper_figures/orig_image1.png",
-    "Embedded/NUCLEOF446RE/paper_figures/fig3_probe_rs_flash.png",
-    "Embedded/NUCLEOF446RE/paper_figures/fig2_nucleo_pinout.png",
-    "Embedded/NUCLEOF446RE/paper_figures/fig1_stlink_com4.png",
-    "Embedded/NUCLEOF446RE/Rust裸机开发STM32投稿_修订稿.md",
-    "Embedded/NUCLEOF446RE/figures/databrief_page3.png",
-    "Embedded/NUCLEOF446RE/figures/databrief_page2.png",
-    "Embedded/NUCLEOF446RE/figures/databrief_page1.png",
-    "Embedded/NUCLEOF446RE/figures/pdf_jpeg_11.jpg",
-    "Embedded/NUCLEOF446RE/figures/pdf_jpeg_10.jpg",
-    "Embedded/NUCLEOF446RE/other.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/other.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/签名和防降级.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/试运行确认和回滚.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/升级状态区，写到一半掉电能接着判断.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/串口分包接收，带 ACK 和重传.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/擦除扇区，把镜像写进槽 B.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/镜像头和 CRC.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/分区、链接，bootloader 跳进槽 A.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader2.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader copy.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch22/bootloader.md",
-    "Embedded/ESP32/readme.md",
-    "Embedded/NUCLEOF446RE/nucleo-f446re/src/ch19/readme.md",
-    "Embedded/readme.md",
-    "Embedded/Microchip/readme.md",
-    "Embedded/入门指引/如何入门.md",
-    "Embedded/遇到的坑.md",
-    "Embedded/嵌入式副业.md",
-    "Embedded/Oxide.md",
-    "README.md",
-    "Embedded/开发板/gd32.md",
-    "Embedded/开发板/stm32.md"
+    "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working/dep-graph.part.bin",
+    "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working",
+    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq-working/dep-graph.part.bin",
+    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq-working",
+    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq.lock",
+    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f-working/dep-graph.part.bin",
+    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f-working",
+    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f.lock",
+    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working/dep-graph.part.bin",
+    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working",
+    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hp13fynkhx-1gb8i5s-working/dep-graph.part.bin"
   ]
 }
