@@ -11,10 +11,14 @@
             "id": "4004157eee30d11f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Embedded/RTOS/zephyr/readme.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "readme"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Embedded/RTOS/zephyr/readme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -155,6 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Embedded/RTOS/zephyr/readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -163,12 +169,12 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,16 +189,51 @@
   },
   "active": "4004157eee30d11f",
   "lastOpenFiles": [
-    "Embedded/RTOS/RTIC",
-    "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working/dep-graph.part.bin",
-    "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working",
-    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq-working/dep-graph.part.bin",
-    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq-working",
-    "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq.lock",
-    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f-working/dep-graph.part.bin",
-    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f-working",
-    "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f.lock",
-    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working/dep-graph.part.bin",
-    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working"
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/dev_kits/xg24_dk2601b/doc/img/xg24_dk2601b.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/support/openocd.cfg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3402a/doc/slstk3402a.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/doc/slstk3701a.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3402a/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3401a/doc/slstk3401a.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3401a/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3400a/doc/slstk3400a.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3400a/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32tg_stk3300/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32tg_stk3300/doc/efm32tg_stk3300.webp",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32wg_stk3800/doc/index.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32wg_stk3800/doc/efm32wg_stk3800.jpg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/support/openocd.cfg",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/doc/xg29_rb4413a.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/doc/xg29_rb4413a.webp",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/doc/bg29_rb4420a.webp",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/doc/xg29_rb4412a.rst",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg29/doc/xg29_rb4412a.webp",
+    "Embedded/RTOS/zephyr/zephyr/boards/silabs/radio_boards/xg27/doc/xg27_rb4194a.webp",
+    "Embedded/RTOS/zephyr/zephyr/modules/hal_nxp/mcux/readme.md",
+    "Embedded/RTOS/readme.md",
+    "Embedded/RTOS/zephyr/readme.md",
+    "Embedded/RTOS/zephyr/readme.md",
+    "Embedded/RTOS/rust-for-zephyr.md",
+    "Embedded/RTOS/zephyr/zephyr/samples/modules/tflite-micro/hello_world/train/README.md",
+    "Embedded/RTOS/zephyr/zephyr/samples/modules/tflite-micro/magic_wand/train/README.md",
+    "Embedded/RTOS/zephyr/zephyr/samples/drivers/modem/at_client/script/README_hl78xx_fw_update.md",
+    "Embedded/RTOS/zephyr/zephyr/tests/net/lib/lwm2m/interop/README.md",
+    "Embedded/RTOS/zephyr/zephyr/tests/subsys/logging/log_blocking/README.md",
+    "Embedded/RTOS/zephyr/zephyr/tests/net/wifi/interop/README.md",
+    "Embedded/RTOS/zephyr/zephyr/tests/net/socket/tls_configurations/README.md",
+    "Embedded/RTOS/zephyr/zephyr/tests/arch/arm64/arm64_sve_stress/README.md",
+    "Embedded/RTOS/zephyr/zephyr/doc/_doxygen/mainpage.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/scripts/tests/README.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32_psa_crypto_drivers/stm32_psa_transparent_drivers/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/vc8000nanoe/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32wb/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32_psa_crypto_drivers/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32wb0/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32wba/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wl3x/soc/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wl3x/drivers/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wbaxx/soc/LICENSE.md",
+    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wbaxx/drivers/LICENSE.md"
   ]
 }
