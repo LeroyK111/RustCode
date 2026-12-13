@@ -183,6 +183,7 @@
   },
   "active": "4004157eee30d11f",
   "lastOpenFiles": [
+    "Embedded/RTOS/RTIC",
     "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working/dep-graph.part.bin",
     "shrimp_engine/target/debug/incremental/shrimp_engine-3aeqjyeugcqn2/s-hp13fzwxzm-1d6nngw-working",
     "shrimp_engine/target/debug/incremental/shrimp_engine-0ttbanfgqes0b/s-hp13fzw4bg-1pwn1pq-working/dep-graph.part.bin",
@@ -192,7 +193,6 @@
     "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f-working",
     "rustgrpc/target/debug/incremental/client-3qmagedisv71u/s-hp13fz7l35-0vqro6f.lock",
     "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working/dep-graph.part.bin",
-    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working",
-    "rust-signal-handling/target/debug/incremental/rust_signal_handling-3f5pj6dal2147/s-hp13fynkhx-1gb8i5s-working/dep-graph.part.bin"
+    "egui_graphs_example/target/debug/incremental/egui_graphs_example-2rfkhkoe2ctx8/s-hp13fyvhxi-1fro259-working"
   ]
 }
