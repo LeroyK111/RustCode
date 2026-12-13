@@ -189,6 +189,11 @@
   },
   "active": "4004157eee30d11f",
   "lastOpenFiles": [
+    "Embedded/RTOS/ZephyrRtos/基于实时操作系统TSN协议的研究与移植实践.pdf",
+    "Embedded/RTOS/ZephyrRtos/readme.md",
+    "Embedded/RTOS/ZephyrRtos/zvm嵌入式虚拟机.pdf",
+    "Embedded/RTOS/ZephyrRtos/ZephyrRTOS基础上构建AutoSarCP的智能车控操作系统.pdf",
+    "Embedded/RTOS/ZephyrRtos",
     "Embedded/RTOS/zephyr/build/app-rust-hello/rust/target/thumbv7em-none-eabi/release/build/rustapp/73ff53c9df5763b4/fingerprint/output-lib-rustapp",
     "Embedded/RTOS/zephyr/build/app-rust-hello/rust/target/thumbv7em-none-eabi/release/build/rustapp/92bcf61e5a69cb06/out/librustapp-92bcf61e5a69cb06.a",
     "Embedded/RTOS/zephyr/build/app-rust-hello/CMakeFiles/rules.ninja.tmpc6b95",
@@ -197,13 +202,9 @@
     "Embedded/RTOS/zephyr/build/app-rust-hello/zephyr/edt.pickle.new",
     "Embedded/RTOS/zephyr/build/app-rust-hello/zephyr/snippets_generated.cmake",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/dev_kits/xg24_dk2601b/doc/img/xg24_dk2601b.jpg",
-    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/support/openocd.cfg",
-    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/doc/index.rst",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3402a/doc/slstk3402a.jpg",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3701a/doc/slstk3701a.jpg",
-    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3402a/doc/index.rst",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3401a/doc/slstk3401a.jpg",
-    "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3401a/doc/index.rst",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/slstk3400a/doc/slstk3400a.jpg",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32tg_stk3300/doc/efm32tg_stk3300.webp",
     "Embedded/RTOS/zephyr/zephyr/boards/silabs/starter_kits/efm32wg_stk3800/doc/efm32wg_stk3800.jpg",
@@ -233,7 +234,6 @@
     "Embedded/RTOS/zephyr/modules/hal/stm32/lib/stm32wba/LICENSE.md",
     "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wl3x/soc/LICENSE.md",
     "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wl3x/drivers/LICENSE.md",
-    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wbaxx/soc/LICENSE.md",
-    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wbaxx/drivers/LICENSE.md"
+    "Embedded/RTOS/zephyr/modules/hal/stm32/stm32cube/stm32wbaxx/soc/LICENSE.md"
   ]
 }
